@@ -1,0 +1,73 @@
+body {
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Source Sans Pro", sans-serif;
+}
+.home {
+  background-image: url(./images/hero\ img.jpg);
+  background-position: center;
+  background-size: cover;
+  height: 100vh;
+}
+.home .nav-bar {
+  width: 90%;
+  background-color: #ff305b;
+  margin: auto;
+}
+.home .nav-bar .nav-bar-logo {
+  width: 30%;
+  float: left;
+}
+.home .nav-bar .nav-bar-logo a {
+  text-decoration-line: none;
+  color: #ff305b;
+  display: block;
+  font-size: 24px;
+  font-weight: 800;
+  padding: 24px 0;
+}
+.home .nav-bar .nav-bar-links {
+  width: 45%;
+  float: right;
+}
+.home .nav-bar .nav-bar-links li {
+  display: inline;
+  text-decoration: none;
+  padding: 40px 10px;
+}
+.home .nav-bar .nav-bar-links li a {
+  text-decoration-line: none;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 300;
+  letter-spacing: 0.5px;
+  padding: 20px 0;
+}
+
+.home .nav-bar-content {
+  text-align: center;
+  padding: 300px 0;
+}
+.home .nav-bar-content h3 {
+  margin: 6px;
+  font-family: "Source Sans Pro", sans-serif;
+  color: #fff;
+  font-weight: 600;
+  font-size: 24px;
+}
+.home .nav-bar-content h1 {
+  margin: 0;
+  color: #ff305b;
+  font-size: 70px;
+  font-weight: bold;
+  text-transform: uppercase;
+  font-family: "Source Sans Pro", sans-serif;
+}
+.home .nav-bar-content h4 {
+  font-size: 26px;
+  text-transform: capitalize;
+  color: #fff;
+  font-weight: 300;
+  animation-name: fadeInUp;
+  font-family: "Source Sans Pro", sans-serif;
+}
