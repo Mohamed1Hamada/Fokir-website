@@ -1,56 +1,69 @@
-body {
+* {
   margin: 0;
-  box-sizing: border-box;
+  padding: 0;
   font-family: "Source Sans Pro", sans-serif;
 }
+.container {
+  width: 80%;
+  margin: auto;
+}
+ul {
+  text-decoration: none;
+  list-style: none;
+}
+a {
+  text-decoration-line: none;
+}
 .home {
-  background-image: url(./images/hero\ img.jpg);
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.8)), url(./images/hero\ img.jpg);
   background-position: center;
   background-size: cover;
   height: 100vh;
 }
+
 .home .nav-bar {
-  width: 90%;
-  background-color: #ff305b;
-  margin: auto;
+  background-color: #333;
+  padding: 18px 0;
+  position: relative;
 }
-.home .nav-bar .nav-bar-logo {
-  width: 30%;
+.home .nav-bar .logo {
   float: left;
 }
-.home .nav-bar .nav-bar-logo a {
-  text-decoration-line: none;
+.home .nav-bar .logo a {
   color: #ff305b;
-  display: block;
   font-size: 24px;
   font-weight: 800;
-  padding: 24px 0;
 }
-.home .nav-bar .nav-bar-links {
-  width: 45%;
+.home .nav-bar ul {
   float: right;
 }
-.home .nav-bar .nav-bar-links li {
-  display: inline;
-  text-decoration: none;
-  padding: 40px 10px;
+.home .nav-bar ul li {
+  float: left;
+  padding-right: 30px;
+  padding-top: 5px;
 }
-.home .nav-bar .nav-bar-links li a {
-  text-decoration-line: none;
+.home .nav-bar ul li a {
+  text-transform: capitalize;
   color: #fff;
   font-size: 16px;
   font-weight: 300;
   letter-spacing: 0.5px;
-  padding: 20px 0;
+  transition: color 1s;
+}
+.home .nav-bar ul li a:hover {
+  color: #ff305b;
 }
 
 .home .nav-bar-content {
   text-align: center;
-  padding: 300px 0;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
 }
 .home .nav-bar-content h3 {
   margin: 6px;
-  font-family: "Source Sans Pro", sans-serif;
   color: #fff;
   font-weight: 600;
   font-size: 24px;
@@ -61,7 +74,6 @@ body {
   font-size: 70px;
   font-weight: bold;
   text-transform: uppercase;
-  font-family: "Source Sans Pro", sans-serif;
 }
 .home .nav-bar-content h4 {
   font-size: 26px;
@@ -69,5 +81,67 @@ body {
   color: #fff;
   font-weight: 300;
   animation-name: fadeInUp;
-  font-family: "Source Sans Pro", sans-serif;
+}
+.clear-fix {
+  clear: both;
+}
+@media only screen and (max-width: 768px) {
+  .home .nav-bar ul {
+    position: absolute;
+    left: 0;
+    top: 100%;
+    background-color: #ff305b;
+    width: 50%;
+    opacity: 0;
+    visibility: hidden;
+    z-index: 9999;
+    transition: opacity 3s;
+  }
+  .home .nav-bar ul li {
+    float: none;
+    padding: 18px 0;
+  }
+  .icon {
+    width: 30px;
+    height: 20px;
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+  }
+  .icon span {
+    background-color: #ff305b;
+    width: 100%;
+    position: absolute;
+    height: 4px;
+    display: inline-block;
+    transition: all .4s;
+  }
+  .icon span:nth-child(1) {
+    top: 0;
+  }
+  .icon span:nth-child(2) {
+    top: 50%;
+    transform: translateY(-50%);
+  }
+  .icon span:nth-child(3) {
+    bottom: 0;
+  }
+  .icon:hover + ul {
+    opacity: 1;
+    visibility: visible;
+  }
+  .icon:hover span:nth-child(1) {
+    top: 50%;
+    transform: translateY(-50%);
+    rotate: 45deg;
+  }
+  .icon:hover span:nth-child(2) {
+    opacity: 0;
+  }
+  .icon:hover span:nth-child(3) {
+    top: 50%;
+    transform: translateY(-50%);
+    rotate: -45deg;
+  }
 }
