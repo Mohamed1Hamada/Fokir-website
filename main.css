@@ -466,10 +466,110 @@ a {
     width: 50%;
     margin-bottom: 20px;
   }
+  .portfolio ul {
+    width: 100%;
+  }
 }
 @media only screen and (max-width: 768px) {
   .portfolio .port-item {
     width: 100%;
     margin-bottom: 20px;
   }
+}
+/* client sec */
+.client .client-item {
+  position: relative;
+  padding: 40px;
+  background-color: #eee;
+  width: 60%;
+  margin: 30px auto;
+}
+.client .client-item .item-content .border {
+  border: 100px solid #ff305b;
+  border-color: #ff305b transparent transparent #ff305b;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+.client .client-item .item-photo {
+  z-index: 2;
+  width: 20%;
+  position: relative;
+  float: left;
+  text-align: right;
+  padding-right: 20px;
+}
+.client .client-item .item-photo img {
+  border-radius: 50%;
+  width: 100px;
+}
+.client .client-item .item-content {
+  width: 70%;
+
+  float: left;
+}
+.client h2 {
+  text-align: center;
+  font-weight: 800;
+  line-height: 30px;
+  margin-bottom: 40px;
+  padding-bottom: 30px;
+  position: relative;
+  text-transform: capitalize;
+  font-size: 32px;
+  margin: 0 0 10px;
+  font-family: "Source Sans Pro", sans-serif;
+  color: #333;
+}
+.client h2::after {
+  content: "";
+  left: 0;
+  margin: 0 auto;
+  position: absolute;
+  right: 0;
+  background-color: #ff305b;
+  bottom: 5px;
+  height: 1px;
+  width: 160px;
+}
+.client h2::before {
+  content: "";
+  left: 0;
+  margin: 0 auto;
+  position: absolute;
+  right: 0;
+  border-color: #ff305b;
+  border-style: solid;
+  border-width: 1px 0;
+  bottom: 0;
+  padding: 4px 0 5px;
+  width: 70px;
+}
+.client .client-item .item-content h3 {
+  font-size: 26px;
+  margin-bottom: 10px;
+  font-weight: 600;
+  margin: 0 0 10px;
+  font-family: "Source Sans Pro", sans-serif;
+  color: #333;
+  line-height: 1.1;
+}
+.client .client-item .item-content span {
+  font-size: 16px;
+  font-style: italic;
+  margin: 0 0 15px;
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 300;
+  font-stretch: 100%;
+  color: #555555;
+}
+.client .client-item .item-content p {
+  font-size: 16px;
+  font-style: italic;
+  margin: 0 0 15px;
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 300;
+  font-stretch: 100%;
 }
